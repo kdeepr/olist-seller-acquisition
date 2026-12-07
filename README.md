@@ -99,9 +99,9 @@ The project runs as three notebooks. Each one ends with a decision log that reco
 
 | Notebook | What it does |
 |---|---|
-| [`01_data_audit.ipynb`](notebooks/BMA_01_Data_Audit.ipynb) | Checks that the tables join cleanly, finds the missing and "unknown" channel values, traces most untracked leads to one landing page, and sets the 90-day window so late signers aren't unfairly counted as inactive |
-| [`02_seller_outcomes.ipynb`](notebooks/BMA_02_Seller_Outcomes.ipynb) | Builds one row per seller with channel, activation and 90-day GMV, and describes the funnel by channel with Wilson confidence intervals |
-| [`03_modelling.ipynb`](notebooks/BMA_03_Modelling.ipynb) | Fits one model for each step of the funnel and combines them into expected GMV per lead |
+| [`BMA_01_data_audit.ipynb`](notebooks/BMA_01_Data_Audit.ipynb) | Checks that the tables join cleanly, finds the missing and "unknown" channel values, traces most untracked leads to one landing page, and sets the 90-day window so late signers aren't unfairly counted as inactive |
+| [`BMA_02_seller_outcomes.ipynb`](notebooks/BMA_02_Seller_Outcomes.ipynb) | Builds one row per seller with channel, activation and 90-day GMV, and describes the funnel by channel with Wilson confidence intervals |
+| [`BMA_03_modelling.ipynb`](notebooks/BMA_03_Modelling.ipynb) | Fits one model for each step of the funnel and combines them into expected GMV per lead |
 
 ### One model for each step of the funnel
 
@@ -201,18 +201,17 @@ I also built a Power BI dashboard on the same results. It has two pages: the fun
 olist-seller-acquisition/
 ├── README.md
 ├── requirements.txt
-├── .gitignore
 ├── data/
 │   └── README.md                 # how to download the Kaggle data
 ├── notebooks/
-│   ├── BMA_01_data_audit.ipynb
-│   ├── BMA_02_seller_outcomes.ipynb
-│   └── BMA_03_modelling.ipynb
-├── figures/                      # charts used in this README
+│   ├── BMA_01_Data_audit.ipynb
+│   ├── BMA_02_Seller_outcomes.ipynb
+│   └── BMA_03_Modelling.ipynb
+├── images/                      # charts used in this README
 └── dashboard/
     ├── Olist_Channel_Dashboard.pdf
-    ├── dashboard_page1.png
-    ├── dashboard_page2.png
+    ├── Dashboard_Page1.png
+    ├── Dashboard_page2.png
     └── olist_dashboard_data.xlsx
 ```
 
