@@ -56,7 +56,7 @@ That misses the part that matters. A seller who signs and never sells anything c
 
 > **What I would tell the marketing team:** judge channels by revenue per lead, not by sign-up rate. On that measure, paid search is the strongest channel you can buy. And fix the tracking on that one landing page, because right now about 1 in 7 leads can't be credited to any channel.
 
-![Seller funnel](figures/01_funnel.png)
+![Seller funnel](images/01_funnel.png)
 
 ---
 
@@ -99,9 +99,9 @@ The project runs as three notebooks. Each one ends with a decision log that reco
 
 | Notebook | What it does |
 |---|---|
-| [`01_data_audit.ipynb`](notebooks/01_data_audit.ipynb) | Checks that the tables join cleanly, finds the missing and "unknown" channel values, traces most untracked leads to one landing page, and sets the 90-day window so late signers aren't unfairly counted as inactive |
-| [`02_seller_outcomes.ipynb`](notebooks/02_seller_outcomes.ipynb) | Builds one row per seller with channel, activation and 90-day GMV, and describes the funnel by channel with Wilson confidence intervals |
-| [`03_modelling.ipynb`](notebooks/03_modelling.ipynb) | Fits one model for each step of the funnel and combines them into expected GMV per lead |
+| [`01_data_audit.ipynb`](notebooks/BMA_01_Data_Audit.ipynb) | Checks that the tables join cleanly, finds the missing and "unknown" channel values, traces most untracked leads to one landing page, and sets the 90-day window so late signers aren't unfairly counted as inactive |
+| [`02_seller_outcomes.ipynb`](notebooks/BMA_02_Seller_Outcomes.ipynb) | Builds one row per seller with channel, activation and 90-day GMV, and describes the funnel by channel with Wilson confidence intervals |
+| [`03_modelling.ipynb`](notebooks/BMA_03_Modelling.ipynb) | Fits one model for each step of the funnel and combines them into expected GMV per lead |
 
 ### One model for each step of the funnel
 
@@ -129,7 +129,7 @@ The confidence intervals for this come from 500 bootstrap resamples.
 
 ### Where each channel wins or loses
 
-![Model results](figures/03_model_results.png)
+![Model results](images/03_model_results.png)
 
 | Step | Paid search vs organic search | 95% CI | p-value | What it means |
 |---|---:|---:|---:|---|
@@ -151,7 +151,7 @@ Every version has p < 0.005. Adjusting for business type made the effect slightl
 
 ### What a lead is worth
 
-![GMV per 100 leads](figures/02_gmv_per_100_leads.png)
+![GMV per 100 leads](images/02_gmv_per_100_leads.png)
 
 | Channel | Leads | Sign rate | Activation rate | Active sellers per 100 leads | 90-day GMV per 100 leads | 95% CI |
 |---|---:|---:|---:|---:|---:|---:|
@@ -184,9 +184,9 @@ The paid search and organic search intervals overlap between R$ 4,536 and R$ 6,6
 
 I also built a Power BI dashboard on the same results. It has two pages: the funnel and channel scorecard, and the model results.
 
-![Dashboard: funnel and channel scorecard](dashboard/dashboard_page1.png)
+![Dashboard: funnel and channel scorecard](dashboard/Dashboard_Page1)
 
-![Dashboard: model results](dashboard/dashboard_page2.png)
+![Dashboard: model results](dashboard/Dashboard_page2)
 
 | File | What it is |
 |---|---|
