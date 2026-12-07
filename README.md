@@ -184,9 +184,9 @@ The paid search and organic search intervals overlap between R$ 4,536 and R$ 6,6
 
 I also built a Power BI dashboard on the same results. It has two pages: the funnel and channel scorecard, and the model results.
 
-![Dashboard: funnel and channel scorecard](dashboard/Dashboard_Page1)
+![Dashboard: funnel and channel scorecard](dashboard/Dashboard_Page1.png)
 
-![Dashboard: model results](dashboard/Dashboard_page2)
+![Dashboard: model results](dashboard/Dashboard_page2.png)
 
 | File | What it is |
 |---|---|
