@@ -205,9 +205,9 @@ olist-seller-acquisition/
 ├── data/
 │   └── README.md                 # how to download the Kaggle data
 ├── notebooks/
-│   ├── 01_data_audit.ipynb
-│   ├── 02_seller_outcomes.ipynb
-│   └── 03_modelling.ipynb
+│   ├── BMA_01_data_audit.ipynb
+│   ├── BMA_02_seller_outcomes.ipynb
+│   └── BMA_03_modelling.ipynb
 ├── figures/                      # charts used in this README
 └── dashboard/
     ├── Olist_Channel_Dashboard.pdf
