@@ -232,4 +232,4 @@ I built everything in Google Colab. To run it there, upload the CSVs to your Goo
 
 ## Contact
 
-Kuladeep · [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · [GitHub](https://github.com/kdeepr)
+Kuladeep · [LinkedIn]([https://www.linkedin.com/in/YOUR-PROFILE](https://www.linkedin.com/in/kuladeep-roy-813854210/)) · [GitHub](https://github.com/kdeepr)
